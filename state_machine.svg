@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 640" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1160" height="640" fill="#f7f8fa"/>
+  <text x="30" y="46" font-size="24" font-weight="bold" fill="#1a202c">孵化企业状态机草图（综合奇绩创坛 / 启迪之星 / 国科发区〔2018〕300号口径）</text>
+  <text x="30" y="72" font-size="13" fill="#718096">每条流转标注触发条件；时限口径：入驻成立≤24个月，孵化时限48/60个月（300号），启迪在孵时限42个月</text>
+
+  <!-- 状态节点 -->
+  <g font-size="18" font-weight="bold" text-anchor="middle">
+    <rect x="60" y="240" width="170" height="80" rx="12" fill="#ebf4ff" stroke="#3b6fd4" stroke-width="2"/>
+    <text x="145" y="275" fill="#2a4d8f">申请</text>
+    <text x="145" y="300" font-size="12" font-weight="normal" fill="#5a6f92">Submitted</text>
+
+    <rect x="380" y="240" width="170" height="80" rx="12" fill="#fffbeb" stroke="#c08a2d" stroke-width="2"/>
+    <text x="465" y="275" fill="#8a6116">评审中</text>
+    <text x="465" y="300" font-size="12" font-weight="normal" fill="#9c7a35">Under Review</text>
+
+    <rect x="700" y="240" width="170" height="80" rx="12" fill="#eefaf0" stroke="#2f855a" stroke-width="2"/>
+    <text x="785" y="275" fill="#22543d">在孵</text>
+    <text x="785" y="300" font-size="12" font-weight="normal" fill="#3f7a58">Incubating</text>
+
+    <rect x="990" y="200" width="150" height="80" rx="42" fill="#22543d" stroke="#1c4633" stroke-width="2"/>
+    <text x="1065" y="235" fill="#ffffff">毕业</text>
+    <text x="1065" y="260" font-size="12" font-weight="normal" fill="#c6f6d5">Graduated（终点）</text>
+
+    <rect x="700" y="480" width="170" height="80" rx="42" fill="#e2e8f0" stroke="#4a5568" stroke-width="2"/>
+    <text x="785" y="515" fill="#2d3748">退出</text>
+    <text x="785" y="540" font-size="12" font-weight="normal" fill="#718096">Exited（终点）</text>
+  </g>
+
+  <!-- 主流程流转 -->
+  <g stroke="#4a5568" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="230" y1="280" x2="372" y2="280"/>
+    <line x1="550" y1="280" x2="692" y2="280"/>
+    <line x1="870" y1="262" x2="982" y2="240"/>
+  </g>
+
+  <g font-size="12.5" fill="#2d3748">
+    <text x="301" y="264" text-anchor="middle">申请表/BP、营业执照、</text>
+    <text x="301" y="281" text-anchor="middle">知识产权等材料齐备提交</text>
+
+    <text x="621" y="240" text-anchor="middle">初审通过 + 复审评审会路演答辩</text>
+    <text x="621" y="257" text-anchor="middle">综合评分达标，签订孵化服务协议</text>
+
+    <text x="928" y="188" text-anchor="middle">满足毕业条件之一：高企备案 / 累计获投</text>
+    <text x="928" y="205" text-anchor="middle">超500万 / 连续2年营收累计超1000万 /</text>
+    <text x="928" y="222" text-anchor="middle">并购或挂牌上市（300号第九条）</text>
+  </g>
+
+  <!-- 退出流转 -->
+  <g stroke="#a0aec0" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M 145 320 C 145 430, 380 520, 692 520"/>
+    <path d="M 505 320 C 560 400, 620 470, 694 510"/>
+    <path d="M 800 320 C 820 380, 815 430, 790 472"/>
+  </g>
+
+  <g font-size="12.5" fill="#4a5568">
+    <text x="180" y="470" >申请阶段主动撤回，</text>
+    <text x="180" y="487">或材料逾期不补视为放弃</text>
+    <text x="497" y="415">评审未通过：初审不符合硬性条件，</text>
+    <text x="497" y="432">或评审会评分低于录取门槛</text>
+    <text x="828" y="395">孵化时限届满未毕业（48/60个月，启迪42个月）/</text>
+    <text x="828" y="412">违反孵化协议被清退 / 企业主动迁出或解散</text>
+  </g>
+
+  <!-- 说明框 -->
+  <g>
+    <rect x="60" y="90" width="340" height="118" rx="8" fill="#ffffff" stroke="#cbd5e0"/>
+    <text x="76" y="114" font-size="13" font-weight="bold" fill="#1a202c">在孵期例行事件（不改变状态，产生留痕）</text>
+    <text x="76" y="136" font-size="12" fill="#4a5568">· 年度统计报送（300号第十三条）</text>
+    <text x="76" y="155" font-size="12" fill="#4a5568">· 定期考核（启迪：定期考核；300号：第十四条）</text>
+    <text x="76" y="174" font-size="12" fill="#4a5568">· 融资/知识产权/营收等档案字段更新</text>
+    <text x="76" y="193" font-size="12" fill="#4a5568">· 服务记录留痕（政策申报、投融资对接等）</text>
+  </g>
+</svg>
